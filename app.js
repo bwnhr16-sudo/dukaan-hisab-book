@@ -1,5 +1,5 @@
 const $=id=>document.getElementById(id);
-let KEY="dukaanHisabV1",activeAccount=null;
+let KEY="dukaanHisabV1",activeAccount=null,activeRole="customer";
 const ACCOUNT_KEY="dukaanHisabAccountsV1";
 let accounts=[];try{accounts=JSON.parse(localStorage.getItem(ACCOUNT_KEY)||"[]")}catch(e){accounts=[]}
 let data={entries:[],people:[],modules:[]};
